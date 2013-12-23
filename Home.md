@@ -51,36 +51,34 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
  双击执行src\VimDesktop\vimd.ahk,即启动了VimDesktop。此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
 
-``
-;=====Total Commander快捷键配置=============
-[TTOTAL_CMD]
-;热键定义语法
-;ff 热键 --按下两次f键
-;<cm_SearchFor> 对应的动作
-;[=normal] 在normal模式下生效
-ff=<cm_SearchFor>[=normal]
+	;=====Total Commander快捷键配置=============
+	[TTOTAL_CMD]
+	;热键定义语法
+	;ff 热键 --按下两次f键
+	;<cm_SearchFor> 对应的动作
+	;[=normal] 在normal模式下生效
+	ff=<cm_SearchFor>[=normal]
 
-;全选
-a=<cm_SelectAll>[=normal]
+	;全选
+	a=<cm_SelectAll>[=normal]
 
-;全部取消
-<shift>a=<cm_ClearAll>[=normal]
+	;全部取消
+	<shift>a=<cm_ClearAll>[=normal]
 
-;删除
-dd=<cm_Delete>[=normal]
+	;删除
+	dd=<cm_Delete>[=normal]
 
-;编辑
-e=<cm_edit>[=normal]
+	;编辑
+	e=<cm_edit>[=normal]
 
-;弹出右键菜单
-<shift>e=<cm_ContextMenu>[=normal]
+	;弹出右键菜单
+	<shift>e=<cm_ContextMenu>[=normal]
 
-;查看
-v=<cm_list>[=normal]
+	;查看
+	v=<cm_list>[=normal]
 
-;弹出USB设备,使用括号指定可执行文件
-dr=(D:\USB_Disk_Eject\USB_Disk_Eject.exe)[=normal]
-``
+	;弹出USB设备,使用括号指定可执行文件
+	dr=(D:\USB_Disk_Eject\USB_Disk_Eject.exe)[=normal]
 
  
 
