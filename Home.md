@@ -42,14 +42,68 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
  VimDesktop 开发版 ：https://github.com/victorwoo/vimdesktop/archive/develop.zip
 
-3.必要配置
-
- * 不做任何配置时，您将使用vimd的默认快捷键进行相关操作
- * 配置文件-- src\VimDesktop\vimd.ini，可在其内自定义快捷键取代默认的快捷键，可参考我们提供的示例文件 src\VimDesktop\vimd.ini.help.txt 进行修改。下面提供部分示例
-
-4.启动软件
+3.启动软件
 
  双击执行src\VimDesktop\vimd.ahk,即启动了VimDesktop。此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
+
+ 此时VimDesktop在系统托盘添加了一个图标，并自动注册了很多热键，可通过右键菜单“显示热键”，来查看：
+
+ * 窗口：快捷键起作用的应用窗口，其中全局--相当于系统级的全局快捷键；general--对所有窗口都起作用;TTotal_CMD,为Total Commander定义的快捷键
+ * 模式：类似于Vim的模式，通常包括normal模式(按下Ctrl+ESC可进入），该模式下可使用类似Vim的快捷键进行相关操作，如j向下滚动；insert模式（在Normal模式下按下i可进入insert模式），此时通常不包括任何快捷键定义，此时VimDesktop将不起作用
+
+
+
+## 快速上手
+
+### IE浏览器示例
+
+1.打开IE浏览器
+2.按下快捷键Ctrl+ESC即进入normal模式
+3.按下j,向下滚动
+4.按下k,向上滚动
+5.按下x，关闭窗口
+
+说明：
+
+ * 更多快捷键，VimDesktop托盘图标右键菜单-查看热键，其中窗口-general，模式-normal下的快捷键均可使用
+ * 如需输入地址、编写内容等，请首先按下 i 进入insert模式，否则将无法正确输入j/k等字符
+
+### Total Commander示例
+
+打开Total Commander，此时默认即为normal模式，此时可使用的常用快捷键如下。
+
+标签导航：
+
+ * g0,激活最后第一个标签页
+ * g1，激活第一个标签页
+ * g2，激活第二个标签页
+ * gt/gT，激活前一个/后一个标签页
+
+文件导航相关：
+ * j/k,可上下移动当前文件
+ * gg/G,移动光标到最顶端/最底端，相当于HOME/END
+ * u,返回上一层次文件夹
+ * H,L，后退与前进
+ * n,为历史菜单,通过按下历史条目对应的字母即可快速导航到历史路径
+ * /,打开快速搜索菜单
+ * J/K，向上、向下选中文件、文件夹
+ * r，可对当前文件进行改名
+ * R，按下R可对当前选中文件进行批量重命名
+ * fc，可将当前选中文件复制到对侧窗口
+ * fx，可将当前选中文件移动到对侧窗口
+ * y，复制选中文件名到剪切版
+ * Y，复制选中文件名及路径到剪切版
+
+更多功能及快捷键：VimDesktop托盘图标，右键菜单，查看热键，窗口-TTotal_CMD,模式normal
+
+
+## 个性化应用
+
+### 通过配置文件自定义快捷键
+
+一千个读者眼里有一千个哈姆雷特，每个人都可以根据自己的喜好来自定义快捷键。
+
+配置文件-- src\VimDesktop\vimd.ini，可在其内自定义快捷键取代默认的快捷键，可参考我们提供的示例文件 src\VimDesktop\vimd.ini.help.txt 进行修改。下面提供部分示例
 
 	;=====Total Commander快捷键配置=============
 	[TTOTAL_CMD]
@@ -79,17 +133,14 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 	;弹出USB设备,使用括号指定可执行文件
 	dr=(D:\USB_Disk_Eject\USB_Disk_Eject.exe)[=normal]
+### 编写ahk插件
 
- 
+如果您对ahk比较熟悉，请参考src\VimDesktop\TotalCommander文件夹中的内容来编写插件，丰富VimDesktop的功能。
 
-## 快速上手
+## 为VimDesktop做贡献
 
-
-
-
-个性化应用
-----------------
-
-为VimDesktop做贡献
---------------------
-
+ * 提交问题或建议：https://github.com/victorwoo/vimdesktop/issues
+ * 帮助编写文档：https://github.com/victorwoo/vimdesktop/wiki
+ * 编写ahk插件
+ * 参与VimDesktop的开发
+ * 捐助尚未成立的VimDesktop基金会
