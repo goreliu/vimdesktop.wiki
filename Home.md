@@ -31,14 +31,14 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 # VimDesktop的安装与配置
 
-1. 下载安装运行需求软件[Autohotkey](http://l.autohotkey.net/AutoHotkey_L_Install.exe)
+* 下载安装运行需求软件 [Autohotkey](http://l.autohotkey.net/AutoHotkey_L_Install.exe)
 
-2. 下载VimDesktop:根据需要二选一即可，可下载稳定的发行版本，如果希望尝试最新功能，可下载开发版
+* 下载 VimDesktop。根据需要二选一即可，可下载稳定的发行版本，如果希望尝试最新功能，可下载开发版。
 
 	* [VimDesktop 发行版](https://github.com/victorwoo/vimdesktop/archive/master.zip)
 	* [VimDesktop 开发版](https://github.com/victorwoo/vimdesktop/archive/develop.zip)
 
-3. 启动软件
+* 启动软件
 
 双击执行src\VimDesktop\vimd.ahk，即启动了VimDesktop。此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
 
@@ -46,7 +46,7 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 * 窗口：快捷键起作用的应用窗口，其中全局--相当于系统级的全局快捷键；general--对所有窗口都起作用;TTotal_CMD，为Total Commander定义的快捷键
 
-* 模式：类似于Vim的模式，通常包括normal模式(按下Ctrl+ESC可进入），该模式下可使用类似Vim的快捷键进行相关操作，如j向下滚动；insert模式（在Normal模式下按下i可进入insert模式），此时通常不包括任何快捷键定义，此时VimDesktop将不起作用
+* 模式：类似于Vim的模式，通常包括normal模式(按下Ctrl+ESC可进入），该模式下可使用类似Vim的快捷键进行相关操作，如 `j` 向下滚动；insert模式（在Normal模式下按下 `i` 可进入insert模式），此时通常不包括任何快捷键定义，此时VimDesktop将不起作用。
 
 # 快速上手
 
