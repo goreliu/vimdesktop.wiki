@@ -136,6 +136,6 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 * 提交问题或建议：https://github.com/victorwoo/vimdesktop/issues
 * 帮助编写文档：https://github.com/victorwoo/vimdesktop/wiki
-* 编写ahk插件，参考资料： [如何编写一个插件](https://github.com/victorwoo/vimdesktop/wiki/如何编写一个插件)
+* 编写ahk插件，参考资料： [如何编写一个插件](https://github.com/victorwoo/vimdesktop/wiki/How-To-Write-A-Plugin)
 * 参与VimDesktop的开发
 * 捐助尚未成立的VimDesktop基金会
