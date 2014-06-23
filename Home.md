@@ -1,4 +1,4 @@
-[English Version](https://github.com/victorwoo/vimdesktop/wiki/VimDesktop-Introduction-[English-Version])
+If you are not a Chinese, please check the [English Version](https://github.com/victorwoo/vimdesktop/wiki/VimDesktop-Introduction-[English-Version])
 
 # 什么是VimDesktop
 
