@@ -1,3 +1,5 @@
+[My English is not good actually. Please correct anything incorrect.]
+
 # What is VimDesktop
 
 VimDesktop = Vim Mode At Desktop
@@ -11,4 +13,9 @@ Yes! Yes! Yes!
 
 # Who should use VimDesktop
 - **Vimer**: The guy who obsessed with keyboard and vim-like operation. And want vim-like operation used in every place.
-- Total Commander: If you are a TC FAN, and consider TC really improved your efficiency. I think you really should try VimDesktop. As so far, TC is the most perfect supported program, VimDesktop is evolved from ViATc after all.
+- **Total Commander**: If you are a TC FAN, and consider TC really improved your efficiency. I think you really should try VimDesktop. As so far, TC is the most perfect supported program, VimDesktop is evolved from ViATc after all.
+- **User of Vimperator or Pentadactyl**: If the Vimperator or Pentadactyl is the most important reason of using Firefox, you mustn't missing VimDesktop.
+- If you don't know what are they all above, and you happened like interesting tools, try VimDesktop!
+
+# What VimDesktop Can
+Simply, VimDesktop is the tool which can define shortcut easily
