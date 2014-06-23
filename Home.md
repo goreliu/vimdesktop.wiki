@@ -1,3 +1,5 @@
+[English Version](https://github.com/victorwoo/vimdesktop/wiki/VimDesktop-Introduction-[English-Version])
+
 # 什么是VimDesktop
 
 VimDesktop = Vim Mode At Desktop. 
