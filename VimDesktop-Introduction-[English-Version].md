@@ -1,5 +1,3 @@
-[My English is not good actually. Please correct anything incorrect.]
-
 # What is VimDesktop
 
 VimDesktop = Vim Mode At Desktop
@@ -13,4 +11,4 @@ Yes! Yes! Yes!
 
 # Who should use VimDesktop
 - **Vimer**: The guy who obsessed with keyboard and vim-like operation. And want vim-like operation used in every place.
-- **Total Commander**: If you are a TC FAN, and consider TC really improved your efficiency. I think you really should try VimDesktop. As so far, TC is the most perfect supported program, VimDesktop is evolved from ViATc after all.
+- Total Commander: If you are a TC FAN, and consider TC really improved your efficiency. I think you really should try VimDesktop. As so far, TC is the most perfect supported program, VimDesktop is evolved from ViATc after all.
