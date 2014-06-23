@@ -18,4 +18,4 @@ Yes! Yes! Yes!
 - If you don't know what are they all above, and you happened like interesting tools, try VimDesktop!
 
 # What VimDesktop Can
-Simply, VimDesktop is the tool which can define shortcut easily
+Generally, VimDesktop is the tool which can define shortcut easily
