@@ -17,5 +17,5 @@ Yes! Yes! Yes!
 - **User of Vimperator or Pentadactyl**: If the Vimperator or Pentadactyl is the most important reason of using Firefox, you mustn't missing VimDesktop.
 - If you don't know what are they all above, and you happened like interesting tools, try VimDesktop!
 
-# What VimDesktop Can
+# What is VimDesktop capable of
 Generally, VimDesktop is the tool which can define shortcut easily
