@@ -170,7 +170,7 @@ S*（计算所有选定文件的md5）
 B I M N O Q W Z
 ```
 
-## TC快捷键配置（wincmd.ini）：
+## TC快捷键配置（wincmd.ini）
 
 ```
 [Shortcuts]
@@ -184,7 +184,7 @@ f11=cm_SwitchToPreviousTab
 f12=cm_SwitchToNextTab
 ```
 
-## TC自定义命令配置（usercmd.ini）：
+## TC自定义命令配置（usercmd.ini）
 
 ```
 [em_mintty]
