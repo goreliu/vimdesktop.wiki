@@ -1,6 +1,6 @@
 [English Version](https://github.com/goreliu/vimdesktop/wiki/VimDesktop-Introduction-[English-Version])
 
-# 什么是VimDesktop
+## 什么是VimDesktop
 
 VimDesktop = Vim Mode At Desktop. 
 
@@ -10,7 +10,7 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 2013年，viatc扩展为vimd(Vim Mode At Desktop)，使得我们可以在Windows的任意桌面程序上使用Vim的模式进行操作。
 
-# VimDesktop适用对象
+## VimDesktop适用对象
 
 * Total Commander：最好你已经安装并使用了Total Commander，认为TC大大提高了你的工作效率，那么你一定要尝试一下VimDesktop，VimDesktop将会再一次提升你的使用境界--vimd目前对Total Commander的支持最为成熟和完善，毕竟vimd是从viatc发展过来的且更为强大；
 * 如果你使用Vim作为编辑器，对Vim的操作模式和快捷键有些狂热，希望把它们应用在任何场合，那么VimDesktop也许正是你的期待；
@@ -18,7 +18,7 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 * 如果你使用AutoHotkey编写一些脚本用来辅助工作，那么VimDesktop可以为您提供一种Vim的方式来集中管理这些脚本
 * 如果上述情况你都不了解，那么你必须是一个拥有折腾精神的人，好好学习，天天向上吧
 
-# VimDesktop能干什么
+## VimDesktop能干什么
 
  简单来说，可以将VimDesktop理解为一个可以自定义快捷键的工具；不简单的地方在于，VimDesktop拥有高度可配置性的定义方式：
 
@@ -31,7 +31,7 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 * 可以通过Autohotkey模拟发送按键实现对应功能
 * 可以通过Autohotkey编写特定方法实现想要的功能，Autohotkey让你几乎无所不能...
 
-# VimDesktop的安装与配置
+## VimDesktop的安装与配置
 
 * 下载安装运行需求软件 [Autohotkey Unicode](http://ahkscript.org/download/ahk-install.exe)
    * 注：开发版已内置AutoHotKey Unicode 32-bit版(被改名为vimd.exe)，可无需下载
@@ -51,9 +51,9 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 * 模式：类似于Vim的模式，通常包括normal模式(按下Ctrl+ESC可进入），该模式下可使用类似Vim的快捷键进行相关操作，如 `j` 向下滚动；insert模式（在Normal模式下按下 `i` 可进入insert模式），此时通常不包括任何快捷键定义，此时VimDesktop将不起作用。
 
-# 快速上手
+## 快速上手
 
-## IE浏览器示例
+### IE浏览器示例
 
 1. 打开IE浏览器
 2. 按下快捷键 `Ctrl+ESC` 即进入normal模式
@@ -66,18 +66,18 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 * 更多快捷键，VimDesktop托盘图标右键菜单-查看热键，其中窗口-general，模式-normal下的快捷键均可使用
 * 如需输入地址、编写内容等，请首先按下 i 进入insert模式，否则将无法正确输入j/k等字符
 
-## Total Commander示例
+### Total Commander示例
 
 打开Total Commander，此时默认即为normal模式，此时可使用的常用快捷键如下。
 
-### 标签导航
+#### 标签导航
 
  * `g0`，激活最后第一个标签页
  * `g1`，激活第一个标签页
  * `g2`，激活第二个标签页
  * `gt` / `gT`，激活前一个/后一个标签页
 
-### 文件导航相关
+#### 文件导航相关
  * `j` / `k`，可上下移动当前文件
  * `gg` / `G`，移动光标到最顶端/最底端，相当于HOME/END
  * `u`，返回上一层次文件夹
@@ -92,7 +92,7 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
  * `y`，复制选中文件名到剪切版
  * `Y`，复制选中文件名及路径到剪切版
 
-### 将TotalCommander作为文件打开对话框
+#### 将TotalCommander作为文件打开对话框
  * `<lwin>o` ,全局快捷键,在文件对话框或任意文字编辑界面按下该快捷键将跳转至TC并激活select模式，该模式下可通过按下回车或Ctrl+回车选定文件；未多选情况下在文件夹上按下回车时，进入该文件夹而非选定
  * 可通过配置文件设置自动激活TC进行文件选择，并排除不需要的自动跳转，注意：仅当对话框的输入框内无文字时才进行自动跳转
 
@@ -109,9 +109,9 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 更多功能及快捷键：VimDesktop托盘图标，右键菜单，查看热键，窗口-TTotal_CMD，模式normal
 
-# 个性化应用
+## 个性化应用
 
-## 通过配置文件自定义快捷键
+### 通过配置文件自定义快捷键
 
 一千个读者眼里有一千个哈姆雷特，每个人都可以根据自己的喜好来自定义快捷键。
 
@@ -146,11 +146,11 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 	;弹出USB设备，使用括号指定可执行文件
 	dr=(D:\USB_Disk_Eject\USB_Disk_Eject.exe)[=normal]
 
-## 编写ahk插件
+### 编写ahk插件
 
 如果您对ahk比较熟悉，请参考src\VimDesktop\TotalCommander文件夹中的内容来编写插件，丰富VimDesktop的功能。
 
-# 为VimDesktop做贡献
+## 为VimDesktop做贡献
 
 * 提交问题或建议：https://github.com/victorwoo/vimdesktop/issues
 * 帮助编写文档：https://github.com/victorwoo/vimdesktop/wiki
