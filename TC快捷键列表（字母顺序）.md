@@ -73,7 +73,7 @@ ctrl+a（全选所有文件）
 ctrl+b（或PgUp，上一页）
 ctrl+c（复制所有选定文件，如果没有选定文件，则复制光标所在文件，下同）
 ctrl+d（同d，书签）
-ctrl+e（同:，定位到下方命令行）
+ctrl+e*（使用外置工具解压文件）
 ctrl+f（或PgDn，下一页）
 ctrl+h（在缩略图模式中向左移动光标）
 ctrl+i（同tab，切换焦点到对侧窗口）
@@ -96,7 +96,7 @@ ctrl+y（复制选定文件的所有列）
 ctrl+z（编辑备注）
 
 未使用：ctrl+g
-可用：ctrl+d ctrl+e ctrl+n ctrl+q ctrl+s ctrl+t
+可用：ctrl+d ctrl+n ctrl+q ctrl+s ctrl+t
 ```
 
 ## 其他

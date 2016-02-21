@@ -84,6 +84,7 @@ dr（从书签删除当前目录）
 b（解压文件，默认解压到对侧目录，删除路径后变为解压到当前目录）
 p（压缩文件到对侧目录）
 ctrl+p*（压缩文件到当前目录）
+ctrl+e*（使用自定义工具解压文件）
 ```
 
 ## 8、比较文件和目录
@@ -188,6 +189,7 @@ Q（需要额外脚本，启用、禁用菜单，见最后）
 a=em_mintty
 S+s=em_md5sum
 C+o=em_file
+C+e=em_unexe
 C+w=em_diff
 C+p=cm_PackFiles
 f2=cm_RenameOnly
@@ -209,7 +211,11 @@ cmd=mintty
 param=-e sh -c 'file %S;read'
 [em_diff]
 button=
-cmd=c:\Program Files (x86)\WinMerge\WinMergeU.exe
+cmd=c:\mine\app\WinMerge\WinMergeU.exe
+param=%S
+[em_unexe]
+button=
+cmd=c:\mine\app\uniextract\UniExtract.exe
 param=%S
 [em_md5sum]
 button=
@@ -218,7 +224,6 @@ param=-e sh -c 'md5sum %S;read'
 ; %S 选择的文件名
 ; %O 不带扩展名的文件名
 ; %P 当前路径，用单引号引起
-
 ```
 
 ## 启用、禁用菜单脚本 `language/replace_mnu.sh`
