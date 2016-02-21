@@ -91,12 +91,12 @@ ctrl+t（同t，新建tab）
 ctrl+u（对调两个窗口内容）
 ctrl+v（粘贴已经复制的文件）
 ctrl+x（剪切所有选定文件）
-ctrl+w（同u，关闭当前标签页）
+ctrl+w（使用自定义外部工具比较选定文件或目录）
 ctrl+y（复制选定文件的所有列）
 ctrl+z（编辑备注）
 
 未使用：ctrl+g
-可用：ctrl+d ctrl+e ctrl+n ctrl+q ctrl+s ctrl+t ctrl+w
+可用：ctrl+d ctrl+e ctrl+n ctrl+q ctrl+s ctrl+t
 ```
 
 ## 其他

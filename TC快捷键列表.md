@@ -91,6 +91,7 @@ ctrl+p*（压缩文件到当前目录）
 ```
 C（使用外置工具比较选定的2个文件/目录内容）
 W（使用内置工具比较2个选定文件内容）
+ctrl+w*（使用自定义外置工具比较选定的2个文件/目录内容）
 M（打开内置的“比较两侧目录内容”窗口）
 ctrl+m（比较两侧目录内容，并选定不同的文件）
 ```
@@ -184,9 +185,10 @@ Q（需要额外脚本，启用、禁用菜单，见最后）
 ## TC快捷键配置（wincmd.ini）
 
 ```
-[Shortcuts]
 a=em_mintty
 S+s=em_md5sum
+C+o=em_file
+C+w=em_diff
 C+p=cm_PackFiles
 f2=cm_RenameOnly
 f9=cm_CopyOtherpanel
@@ -201,6 +203,14 @@ f12=cm_SwitchToNextTab
 [em_mintty]
 button=
 cmd=mintty
+[em_file]
+button=
+cmd=mintty
+param=-e sh -c 'file %S;read'
+[em_diff]
+button=
+cmd=c:\Program Files (x86)\WinMerge\WinMergeU.exe
+param=%S
 [em_md5sum]
 button=
 cmd=mintty
@@ -208,6 +218,7 @@ param=-e sh -c 'md5sum %S;read'
 ; %S 选择的文件名
 ; %O 不带扩展名的文件名
 ; %P 当前路径，用单引号引起
+
 ```
 
 ## 启用、禁用菜单脚本 `language/replace_mnu.sh`
