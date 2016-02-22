@@ -75,7 +75,7 @@ ctrl+c（复制所有选定文件，如果没有选定文件，则复制光标�
 ctrl+d（同d，书签）
 ctrl+e*（使用外置工具解压文件）
 ctrl+f（或PgDn，下一页）
-ctrl+g（定位到地址栏，用于直接输入路径，或者复制当前路径）
+ctrl+g（复制当前目录路径）
 ctrl+h（在缩略图模式中向左移动光标）
 ctrl+i（同tab，切换焦点到对侧窗口）
 ctrl+j（同j，在缩略图模式中向下移动光标）
@@ -88,7 +88,7 @@ ctrl+p*（压缩文件到当前目录）
 ctrl+q（同q，在对侧窗口预览光标所在文件）
 ctrl+r（刷新）
 ctrl+s（同/，搜索文件，只显示匹配的文件）
-ctrl+t（同t，新建tab）
+ctrl+t（用资源管理器——explorer.exe打开当前目录）
 ctrl+u（对调两个窗口内容）
 ctrl+v（粘贴已经复制的文件）
 ctrl+x（剪切所有选定文件）
@@ -96,7 +96,7 @@ ctrl+w（使用自定义外部工具比较选定文件或目录）
 ctrl+y（复制选定文件的所有列）
 ctrl+z（编辑备注）
 
-可用：ctrl+d ctrl+n ctrl+q ctrl+s ctrl+t
+可用：ctrl+d ctrl+n ctrl+q ctrl+s
 ```
 
 ## 其他
