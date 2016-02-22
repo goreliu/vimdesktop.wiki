@@ -75,6 +75,7 @@ ctrl+c（复制所有选定文件，如果没有选定文件，则复制光标�
 ctrl+d（同d，书签）
 ctrl+e*（使用外置工具解压文件）
 ctrl+f（或PgDn，下一页）
+ctrl+g（定位到地址栏，用于直接输入路径，或者复制当前路径）
 ctrl+h（在缩略图模式中向左移动光标）
 ctrl+i（同tab，切换焦点到对侧窗口）
 ctrl+j（同j，在缩略图模式中向下移动光标）
@@ -95,7 +96,6 @@ ctrl+w（使用自定义外部工具比较选定文件或目录）
 ctrl+y（复制选定文件的所有列）
 ctrl+z（编辑备注）
 
-未使用：ctrl+g
 可用：ctrl+d ctrl+n ctrl+q ctrl+s ctrl+t
 ```
 
