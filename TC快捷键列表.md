@@ -17,7 +17,7 @@ U（或ctrl+\，到所在磁盘的根目录）
 D（到桌面目录）
 ctrl+f（或PgDn，下一页）
 ctrl+b（或PgUp，上一页）
-ctrl+t（用资源管理器——explorer.exe打开当前目录）
+ctrl+t*（用资源管理器——explorer.exe打开当前目录）
 ```
 
 ## 2、选择文件
@@ -194,6 +194,7 @@ S+s=em_md5sum
 C+o=em_file
 C+e=em_unexe
 C+w=em_diff
+C+t=em_explorer
 C+p=cm_PackFiles
 f2=cm_RenameOnly
 f9=cm_CopyOtherpanel
@@ -206,22 +207,20 @@ f12=cm_SwitchToNextTab
 
 ```
 [em_mintty]
-button=
 cmd=mintty
 [em_file]
-button=
 cmd=mintty
 param=-e sh -c 'file %S;read'
 [em_diff]
-button=
 cmd=c:\mine\app\WinMerge\WinMergeU.exe
 param=%S
 [em_unexe]
-button=
 cmd=c:\mine\app\uniextract\UniExtract.exe
 param=%S
+[em_explorer]
+cmd=explorer
+param=%P
 [em_md5sum]
-button=
 cmd=mintty
 param=-e sh -c 'md5sum %S;read'
 ; %S 选择的文件名
