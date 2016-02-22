@@ -88,7 +88,7 @@ ctrl+p*（压缩文件到当前目录）
 ctrl+q（同q，在对侧窗口预览光标所在文件）
 ctrl+r（刷新）
 ctrl+s（同/，搜索文件，只显示匹配的文件）
-ctrl+t（用资源管理器——explorer.exe打开当前目录）
+ctrl+t*（用资源管理器——explorer.exe打开当前目录）
 ctrl+u（对调两个窗口内容）
 ctrl+v（粘贴已经复制的文件）
 ctrl+x（剪切所有选定文件）
