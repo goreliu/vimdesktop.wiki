@@ -34,65 +34,44 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 ## VimDesktop的安装与配置
 
 * 下载安装运行需求软件 [Autohotkey Unicode](http://ahkscript.org/download/ahk-install.exe)
-   * 注：开发版已内置AutoHotKey Unicode 32-bit版(vimd.x86.exe)和AutoHotKey Unicode 64-bit版(vimd.exe)，可无需下载
+    * 注：发布版已内置AutoHotKey Unicode 32-bit版(vimd.x86.exe)和AutoHotKey Unicode 64-bit版(vimd.exe)，可无需下载
 
 * 下载 VimDesktop。
-
-	* [VimDesktop 开发版](https://github.com/goreliu/vimdesktop/archive/develop.zip)
+    * [VimDesktop 开发版](https://github.com/goreliu/vimdesktop/archive/master.zip)
 
 * 启动软件。
 
-双击执行vimd.ahk（或vimd.exe，或vimd.x86.exe），即启动了VimDesktop。此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
+双击执行vimd.ahk（或vimd-x86-64.exe，或vimd.x86.exe），即启动了VimDesktop。此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
 
-此时VimDesktop在系统托盘添加了一个图标，并自动注册了很多热键，可通过右键菜单“显示热键”，来查看：
+此时VimDesktop在系统托盘添加了一个图标，并自动注册了很多热键，可通过右键菜单“查看热键”，来查看：
 
-* 窗口：快捷键起作用的应用窗口，其中全局——相当于系统级的全局快捷键；general——对所有窗口都起作用;TTotal_CMD，为Total Commander定义的快捷键
+* 窗口：快捷键起作用的应用窗口，其中全局——相当于系统级的全局快捷键；General——对所有窗口都起作用;TTOTAL_CMD，为Total Commander定义的快捷键
 
-* 模式：类似于Vim的模式，通常包括normal模式(按下lwin+t（可在配置文件中修改快捷键）可进入），该模式下可使用类似Vim的快捷键进行相关操作，如 `j` 向下滚动；insert模式（在Normal模式下按下 `i` 可进入insert模式），此时通常不包括任何快捷键定义，此时VimDesktop将不起作用。
+* 模式：类似于Vim的模式，通常包括normal模式(按下win+t（可在配置文件中修改快捷键）可进入），该模式下可使用类似Vim的快捷键进行相关操作，如 `j` 向下滚动；insert模式（在Normal模式下按下 `i` 可进入insert模式），此时通常不包括任何快捷键定义，此时VimDesktop将不起作用。
 
 ## 快速上手
 
 ### IE浏览器示例
 
 1. 打开IE浏览器
-2. 按下快捷键 `lwin+t` 即进入normal模式
+2. 按下快捷键 `win+t` 即进入normal模式
 3. 按下 `j`，向下滚动
 4. 按下 `k`，向上滚动
 5. 按下 `x`，关闭窗口
 
 说明：
 
-* 更多快捷键，VimDesktop托盘图标右键菜单-查看热键，其中窗口-general，模式-normal下的快捷键均可使用
+* 更多快捷键，VimDesktop托盘图标右键菜单-查看热键，其中窗口-General，模式-normal下的快捷键均可使用
 * 如需输入地址、编写内容等，请首先按下 i 进入insert模式，否则将无法正确输入j/k等字符
 
 ### Total Commander示例
 
-打开Total Commander，此时默认即为normal模式，此时可使用的常用快捷键如下。
+打开Total Commander，此时默认即为normal模式，此时可使用的常用快捷键如下：
 
-#### 标签导航
-
- * `g0`，激活最后第一个标签页
- * `g1`，激活第一个标签页
- * `g2`，激活第二个标签页
- * `gt` / `gT`，激活前一个/后一个标签页
-
-#### 文件导航相关
- * `j` / `k`，可上下移动当前文件
- * `gg` / `G`，移动光标到最顶端/最底端，相当于HOME/END
- * `u`，返回上一层次文件夹
- * `H` / `L`，后退与前进
- * `n`，为历史菜单，通过按下历史条目对应的字母即可快速导航到历史路径
- * `/`，打开快速搜索菜单
- * `J` / `K`，向上、向下选中文件、文件夹
- * `r`，可对当前文件进行改名
- * `R`，按下R可对当前选中文件进行批量重命名
- * `fc`，可将当前选中文件复制到对侧窗口
- * `fx`，可将当前选中文件移动到对侧窗口
- * `y`，复制选中文件名到剪切版
- * `Y`，复制选中文件名及路径到剪切版
+[快捷键列表](https://github.com/goreliu/vimdesktop/wiki/TC%E5%BF%AB%E6%8D%B7%E9%94%AE%E5%88%97%E8%A1%A8)
 
 #### 将TotalCommander作为文件打开对话框
- * `<lwin>o`，全局快捷键，在文件对话框或任意文字编辑界面按下该快捷键将跳转至TC并激活select模式，该模式下可通过按下Ctrl+回车选定文件，如需多选则在TC中选定多个文件后再按Ctrl+回车；
+ * `win + o`，全局快捷键，在文件对话框或任意文字编辑界面按下该快捷键将跳转至TC并激活select模式，该模式下可通过按下Ctrl+回车选定文件，如需多选则在TC中选定多个文件后再按Ctrl+回车；
  * 可通过配置文件设置自动激活TC进行文件选择，并排除不需要的自动跳转，注意：仅当对话框的输入框内无文字时才进行自动跳转。
 
         [TotalCommander_Config]
@@ -125,22 +104,22 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
         a=<cm_SelectAll>[=normal]
 
         ;全部取消
-        <shift>a=<cm_ClearAll>[=normal]
+        <c-d>=<cm_ClearAll>[=normal]
 
         ;删除
-        dd=<cm_Delete>[=normal]
+        x=<cm_Delete>[=normal]
 
         ;编辑
         e=<cm_edit>[=normal]
 
         ;弹出右键菜单
-        <shift>e=<cm_ContextMenu>[=normal]
+        o=<cm_ContextMenu>[=normal]
 
         ;查看
-        v=<cm_list>[=normal]
+        w=<cm_list>[=normal]
 
-        ;弹出USB设备，使用括号指定可执行文件
-        dr=(D:\USB_Disk_Eject\USB_Disk_Eject.exe)[=normal]
+        ; 运行命令
+        <s-q>=run|c:\mine\app\run.exe
 
 ### 编写ahk插件
 
