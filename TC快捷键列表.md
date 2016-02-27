@@ -168,6 +168,7 @@ ctrl+回车（将光标所在的文件名复制到下方命令行，命令行里
 ```
 -（显示、隐藏目录树）
 ctrl+r（刷新）
+Q（启用、禁用菜单栏）
 V（界面调整）
 Z（打开配置窗口）
 ctrl+q（打开内部命令帮助窗口）
@@ -186,7 +187,6 @@ win+o（全局快捷键，用tc取代当前的“文件打开对话框”）
 ```
 a*（进入mintty，可在usercmd.ini修改）
 S*（计算所有选定文件的md5）
-Q*（需要额外脚本，启用、禁用菜单，见最后）
 ```
 
 ## TC快捷键配置（wincmd.ini）
@@ -229,26 +229,4 @@ param=-e sh -c 'md5sum %S;read'
 ; %S 选择的文件名
 ; %O 不带扩展名的文件名
 ; %P 当前路径，用单引号引起
-```
-
-## 启用、禁用菜单脚本 `language/replace_mnu.sh`
-
-```
-#!/bin/bash
-
-cd "$(dirname $0)"
-
-grep 'Mainmenu=NONE.MNU' ../wincmd.ini >/dev/null && {
-    sed -i 's/Mainmenu=NONE.MNU/Mainmenu=WCMD_CHN.MNU/g' ../wincmd.ini
-    taskkill //f //im totalcmd.exe
-    cygstart ../totalcmd.exe
-    exit
-}
-
-grep 'Mainmenu=WCMD_CHN.MNU' ../wincmd.ini >/dev/null && {
-    sed -i 's/Mainmenu=WCMD_CHN.MNU/Mainmenu=NONE.MNU/g' ../wincmd.ini
-    taskkill //f //im totalcmd.exe
-    cygstart ../totalcmd.exe
-    exit   
-}
 ```
