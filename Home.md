@@ -35,7 +35,7 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 * 下载 VimDesktop，[最新版本](https://github.com/goreliu/vimdesktop/releases)
 
-* 运行vimd.x86.exe，此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
+* 运行vimd.exe，此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
 
 此时VimDesktop在系统托盘添加了一个图标，并自动注册了很多热键，可通过右键菜单“查看热键”，来查看：
 
