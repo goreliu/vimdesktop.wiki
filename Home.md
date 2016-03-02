@@ -33,15 +33,9 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 ## VimDesktop的安装与配置
 
-* 下载安装运行需求软件 [Autohotkey Unicode](http://ahkscript.org/download/ahk-install.exe)
-    * 注：发布版已内置AutoHotKey Unicode 32-bit版(vimd.x86.exe)和AutoHotKey Unicode 64-bit版(vimd.exe)，可无需下载
+* 下载 VimDesktop，[最新版本](https://github.com/goreliu/vimdesktop/releases)
 
-* 下载 VimDesktop。
-    * [VimDesktop 开发版](https://github.com/goreliu/vimdesktop/archive/master.zip)
-
-* 启动软件。
-
-双击执行vimd.ahk（或vimd-x86-64.exe，或vimd.x86.exe），即启动了VimDesktop。此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
+* 运行vimd.x86.exe，此时VimDesktop也许会弹出窗口要求设置Total Commander的安装路径，设置或直接关闭均可。
 
 此时VimDesktop在系统托盘添加了一个图标，并自动注册了很多热键，可通过右键菜单“查看热键”，来查看：
 
