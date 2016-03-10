@@ -1,27 +1,63 @@
-## 插件设置规则
+## 插件实例
 
-* 插件放在Plugins目录内，插件文件目录名必须和插件名相同，不一定要是类名
-* 插件中的第一行标签 "XXX: " 可以是任意名，不一定要是类名
-* 插件中的函数标签 <XXX> 不能和其它函数中的重名，因为最终要被引入到一个文件中，否则会报错
-* 插件中的第一行标签必须和 XXX_CheckMode()的 XXX 相同
-* <Insert_Mode_EverEdit> 也可以是任意名 但最好设置 Insert_Mode_EverEdit 格式
-* vim.map("热键" , "<绑定标签>" ,  " 这里必须是类名 " )
-* vim.map 中的热键说明 : <lwin>代表左 win
+```
+﻿; 插件名和目录名一致，插件要放到 plugins/PluginName/PluginName.ahk 位置。
+; 放入插件后，重新运行 vimd 会自动启用插件。
+; 标签名请添加 PluginName_ 前缀，避免和其他插件冲突。
 
-<!--
-## 应用对象
+PluginName:
+    ; 定义注释（可选）
+    vim.SetAction("<PluginName_NormalMode>", "进入normal模式")
+    vim.SetAction("<PluginName_InsertMode>", "进入insert模式")
+    vim.SetAction("<PluginName_Function1>", "功能1")
+    vim.SetAction("<PluginName_Function2>", "功能2")
 
-可否同时应用于多个应用程序，比如IE、Maxthon？
--->
+    vim.SetWin("PluginName", "ahk_class名")
+    ; 或：
+    vim.SetWin("PluginName", , "PluginName.exe")
+    ; 如果 class 和 exe 同时填写，以 exe 为准
 
-## 定义模式
+    ; insert模式（如果无需 insert 模式，可去掉）
+    vim.SetMode("insert", "PluginName")
 
-<!--
-默认为哪种模式？如何设置？
--->
+    vim.Map("<esc>", "<PluginName_NormalMode>", "PluginName")
 
-## 定义功能列表及说明
+    ; normal模式（必需）
+    vim.SetMode("normal", "PluginName")
 
-## 定义快捷键映射
+    vim.Map("i", "<PluginName_InsertMode>", "PluginName")
 
-## 完整示例
+    vim.Map("a", "<PluginName_Function1>", "PluginName")
+    vim.Map("b", "<PluginName_Function2>", "PluginName")
+
+    ; 可选
+    vim.BeforeActionDo("PluginName_BeforeActionDo", "PluginName")
+return
+
+; 对符合条件的控件使用insert模式，而不是normal模式
+; 此段代码可以直接复制，但请修改AHK_CLASS的值和RegExMatch的第二个参数
+PluginName_BeforeActionDo()
+{
+    ControlGetFocus, ctrl, AHK_CLASS PluginName
+    ; MsgBox % ctrl
+    if RegExMatch(ctrl, "Edit2")
+        return true
+    return false
+}
+
+<PluginName_NormalMode>:
+    vim.SetMode("normal", "PluginName")
+return
+
+<PluginName_InsertMode>:
+    vim.SetMode("insert", "PluginName")
+return
+
+<PluginName_Function1>:
+    Send, ^n
+return
+
+<PluginName_Function2>:
+    Send, ^p
+return
+```
