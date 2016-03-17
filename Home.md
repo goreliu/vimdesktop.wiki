@@ -68,13 +68,15 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
  * `win + o`，全局快捷键，在文件对话框或任意文字编辑界面按下该快捷键将跳转至TC并激活select模式，该模式下可通过按下Ctrl+回车选定文件，如需多选则在TC中选定多个文件后再按Ctrl+回车；
  * 可通过配置文件设置自动激活TC进行文件选择，并排除不需要的自动跳转，注意：仅当对话框的输入框内无文字时才进行自动跳转。
 
-    [TotalCommander_Config]
-    ;设置为 1 -- 将使用TC作为文件选择对话框，打开文件选择对话框时，会自动跳转到TC
-    ;设置为 0 -- 将禁用TC作为文件选择对话框，此时仍可使用<lwin>o激活TC进行文件选择
-    AsOpenFileDialog=0
+```
+[TotalCommander_Config]
+;设置为 1 -- 将使用TC作为文件选择对话框，打开文件选择对话框时，会自动跳转到TC
+;设置为 0 -- 将禁用TC作为文件选择对话框，此时仍可使用<lwin>o激活TC进行文件选择
+AsOpenFileDialog=0
 
-    ;含有指定字符串的窗体被打开时，禁用自动跳转到TC的功能,以逗号间隔
-    OpenFileDialogExclude=password,密码,任何字符串,工作表名称,查找,替换
+;含有指定字符串的窗体被打开时，禁用自动跳转到TC的功能,以逗号间隔
+OpenFileDialogExclude=password,密码,任何字符串,工作表名称,查找,替换
+```
 
 更多功能及快捷键：VimDesktop托盘图标，右键菜单，查看热键，窗口-TTOTAL_CMD，模式normal
 
@@ -86,34 +88,36 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 配置文件—— vimd.ini，可在其内自定义快捷键取代默认的快捷键，可参考我们提供的示例文件 vimd.ini.help.txt 进行修改。下面提供部分示例：
 
-    ;=====Total Commander快捷键配置=============
-    [TTOTAL_CMD]
-    ;热键定义语法
-    ;ff 热键 --按下两次f键
-    ;<cm_SearchFor> 对应的动作
-    ;[=normal] 在normal模式下生效
-    ff=<cm_SearchFor>[=normal]
+```
+;=====Total Commander快捷键配置=============
+[TTOTAL_CMD]
+;热键定义语法
+;ff 热键 --按下两次f键
+;<cm_SearchFor> 对应的动作
+;[=normal] 在normal模式下生效
+ff=<cm_SearchFor>[=normal]
 
-    ;全选
-    a=<cm_SelectAll>[=normal]
+;全选
+a=<cm_SelectAll>[=normal]
 
-    ;全部取消
-    <c-d>=<cm_ClearAll>[=normal]
+;全部取消
+<c-d>=<cm_ClearAll>[=normal]
 
-    ;删除
-    x=<cm_Delete>[=normal]
+;删除
+x=<cm_Delete>[=normal]
 
-    ;编辑
-    e=<cm_edit>[=normal]
+;编辑
+e=<cm_edit>[=normal]
 
-    ;弹出右键菜单
-    o=<cm_ContextMenu>[=normal]
+;弹出右键菜单
+o=<cm_ContextMenu>[=normal]
 
-    ;查看
-    w=<cm_list>[=normal]
+;查看
+w=<cm_list>[=normal]
 
-    ; 运行命令
-    <s-q>=run|c:\mine\app\run.exe
+; 运行命令
+<s-q>=run|c:\mine\app\run.exe
+```
 
 ### 编写ahk插件
 
