@@ -123,5 +123,5 @@ Vim的模式与快捷键让人着迷，使用Vim的人会希望将这种模式�
 
 * 提交问题或建议：https://github.com/goreliu/vimdesktop/issues
 * 帮助编写文档：https://github.com/goreliu/vimdesktop/wiki
-* 编写ahk插件，参考资料： [如何编写一个插件](https://github.com/goreliu/vimdesktop/wiki/How-To-Write-A-Plugin)
+* 编写ahk插件，参考资料： [如何编写一个插件](https://github.com/goreliu/vimdesktop/wiki/%E5%A6%82%E4%BD%95%E5%86%99%E6%8F%92%E4%BB%B6)
 * 参与VimDesktop的开发
