@@ -8,6 +8,7 @@ VimDesktop 2.0.8 (2016-03-??)
     - 添加`<TC_ReOpenTab>`用于重新打开之前关闭的标签页，映射到`gr`。
     - 添加`<TC_OpenDirsInFile>`，功能是将光标所在的文件内容中的文件夹在新标签页依次打开。
     - 进入 normal 模式后自动将输入法切换到英文。
+    - TC插件改名为`TotalCommander`（从`TTOTAL_CMD`），配置文件中的`TTOTAL_CMD`无需修改。
 - Excel插件
     - 进入单元格编辑状态后自动进入 insert 模式。
 
