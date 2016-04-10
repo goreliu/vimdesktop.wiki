@@ -8,6 +8,7 @@ VimDesktop 2.0.9 (2016-0?-??)
     - 添加`<TC_CreateBlankFile>`用于创建空文件。
     - 添加`TC_Run()`函数，用于在 TC 的命令行运行命令。
     - 添加`<TC_CreateNewFileNewStyle>`，新样式的创建文件菜单，默认映射到`i`。
+    - 添加`<TC_PasteFileEx>`，粘贴文件，如果光标下为目录则粘贴进该目录。
 - GKey工具
     - 添加清除剪切板文字格式功能，映射到 `e`（`win+j` 打开GKey）。
 
