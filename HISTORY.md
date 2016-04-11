@@ -5,6 +5,7 @@ VimDesktop 2.1.0 (2016-0?-??)
 - 主程序
     - 添加`tccmd`类型命令，用于在 TC 的命令行运行命令。
     - 增加`<sp-x>=xxx`类型快捷键，空格 + x。
+    - 增加`wshkey`类型命令，用`Script.Shell`的`SendKeys()`来发送按键，解决按键无法传递的问题。
 - TC插件
     - 添加`<TC_CreateBlankFile>`用于创建空文件。
     - 添加`TC_Run()`函数，用于在 TC 的命令行运行命令。
