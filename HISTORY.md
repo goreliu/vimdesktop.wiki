@@ -8,8 +8,8 @@ VimDesktop 2.1.1 (2016-04-17)
     - 新增`function`类型命令，可带一个参数。
     - 新增`ClickContextMenu()`函数，用于点击右键菜单。
 - RunZ工具
-    - 移除 RunZ 工具，RunZ 地址：https://github.com/goreliu/runz
     - 在 vimd.ini 里新增 RunZ 路径配置，默认在 ../RunZ，方便后续功能联动。
+    - 移除 RunZ 工具，RunZ 地址：https://github.com/goreliu/runz
 - TCDialog插件
     - 优化将当前目录返回调用方的实现方法（将文字选上），方便保存文件时改名。（杜立涛）
 
