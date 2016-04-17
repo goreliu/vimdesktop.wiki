@@ -1,3 +1,13 @@
+VimDesktop 2.1.2 (2016-04-??)
+=============================
+新增功能
+--------
+- Explorer插件
+    - 调整`<Explorer_GotoTC>`为在TC打开 Explorer 当前或选定目录，默认映射到`F`。
+    - 添加`<Explorer_GotoTCInNewTab>`，在TC新标签页打开 Explorer 当前或选定目录，默认映射到`f`。
+    - 添加`<Explorer_GotoTCX>`，同`<Explorer_GotoTC>`，但会关闭 Explorer。
+    - 添加`<Explorer_GotoTCInNewTabX>`，同`<Explorer_GotoTCINNewTab>`，但会关闭 Explorer。
+
 VimDesktop 2.1.1 (2016-04-17)
 =============================
 新增功能
