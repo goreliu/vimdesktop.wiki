@@ -2,6 +2,8 @@ VimDesktop 2.1.2 (2016-04-??)
 =============================
 新增功能
 --------
+- 主程序
+    - 重新布局查看热键和查看插件窗口布局，让其更美观。
 - Explorer插件
     - 调整`<Explorer_GotoTC>`为在TC打开 Explorer 当前或选定目录，默认映射到`F`。
     - 添加`<Explorer_GotoTCInNewTab>`，在TC新标签页打开 Explorer 当前或选定目录，默认映射到`f`。
