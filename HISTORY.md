@@ -5,6 +5,8 @@ VimDesktop 2.1.1 (2016-0?-??)
 - 主程序
     - 新增`<WindowMaxNoTitle>`标签，用于最大化窗口并且隐藏标题栏。
     - 新增`<PrintScreenAndSave>`标签，使用 mspaint 打开全屏或当前窗口截图并保存。
+    - 新增`function`类型命令，可带一个参数。
+    - 新增`ClickContextMenu()`函数，用于点击右键菜单。
 - RunZ工具
     - 移除 RunZ 工具，RunZ 地址：https://github.com/goreliu/runz
     - 在 vimd.ini 里新增 RunZ 路径配置，默认在 ../RunZ，方便后续功能联动。
