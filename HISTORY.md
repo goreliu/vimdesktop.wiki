@@ -1,14 +1,20 @@
-VimDesktop 2.1.2 (2016-04-??)
+VimDesktop 2.1.2 (2016-04-23)
 =============================
 新增功能
 --------
 - 主程序
     - 重新布局查看热键和查看插件窗口布局，让其更美观。
+    - wshkey 改用 SendLevel, 1 实现
 - Explorer插件
     - 调整`<Explorer_GotoTC>`为在TC打开 Explorer 当前或选定目录，默认映射到`F`。
     - 添加`<Explorer_GotoTCInNewTab>`，在TC新标签页打开 Explorer 当前或选定目录，默认映射到`f`。
     - 添加`<Explorer_GotoTCX>`，同`<Explorer_GotoTC>`，但会关闭 Explorer。
     - 添加`<Explorer_GotoTCInNewTabX>`，同`<Explorer_GotoTCINNewTab>`，但会关闭 Explorer。
+
+缺陷修复
+--------
+- TC插件
+    - 修复 TC_CopyNameOnly 不能用的问题。
 
 VimDesktop 2.1.1 (2016-04-17)
 =============================
