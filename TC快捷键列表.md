@@ -19,7 +19,7 @@ D（到桌面目录）
 T（打开驱动器列表）
 ctrl+f（或PgDn，下一页）
 ctrl+b（或PgUp，上一页）
-ctrl+t*（用资源管理器——explorer.exe打开当前目录）
+.（用资源管理器——explorer.exe打开当前目录）
 m（添加标签）
 ;（或'，查看标签）
 ```
@@ -93,8 +93,6 @@ _（取消文件标记，默认配置不启用）
 ```
 b（解压文件，默认解压到对侧目录，删除路径后变为解压到当前目录）
 p（压缩文件到对侧目录）
-ctrl+p*（压缩文件到当前目录）
-ctrl+e*（使用自定义工具解压文件）
 ```
 
 ## 8、比较文件和目录
@@ -102,7 +100,6 @@ ctrl+e*（使用自定义工具解压文件）
 ```
 C（使用内置工具比较2个选定文件内容）
 W（使用外置工具比较选定的2个文件/目录内容）
-ctrl+w*（使用自定义外置工具比较选定的2个文件/目录内容）
 M（打开内置的“比较两侧目录内容”窗口）
 ctrl+m（比较两侧目录内容，并选定不同的文件）
 ```
@@ -186,41 +183,9 @@ win+o（全局快捷键，用tc取代当前的“文件打开对话框”）
 ## TC快捷键配置（wincmd.ini）
 
 ```
-a=em_mintty
-S+s=em_md5sum
-C+o=em_file
-C+e=em_unexe
-C+w=em_diff
-C+t=em_explorer
-C+p=cm_PackFiles
 f2=cm_RenameOnly
 f9=cm_CopyOtherpanel
 f10=cm_MoveOnly
 f11=cm_SwitchToPreviousTab
 f12=cm_SwitchToNextTab
-```
-
-## TC自定义命令配置（usercmd.ini）
-
-```
-[em_mintty]
-cmd=mintty
-[em_file]
-cmd=mintty
-param=-e sh -c 'file %S;read'
-[em_diff]
-cmd=c:\mine\app\WinMerge\WinMergeU.exe
-param=%S
-[em_unexe]
-cmd=c:\mine\app\uniextract\UniExtract.exe
-param=%S
-[em_explorer]
-cmd=explorer
-param=%P
-[em_md5sum]
-cmd=mintty
-param=-e sh -c 'md5sum %S;read'
-; %S 选择的文件名
-; %O 不带扩展名的文件名
-; %P 当前路径，用单引号引起
 ```
