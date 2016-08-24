@@ -94,6 +94,7 @@ _（取消文件标记，默认配置不启用）
 ```
 b（解压文件，默认解压到对侧目录，删除路径后变为解压到当前目录）
 p（压缩文件到对侧目录）
+ctrl+p*（压缩文件到当前目录）
 ```
 
 ## 8、比较文件和目录
@@ -189,4 +190,5 @@ f9=cm_CopyOtherpanel
 f10=cm_MoveOnly
 f11=cm_SwitchToPreviousTab
 f12=cm_SwitchToNextTab
+C+p=cm_PackFiles
 ```
