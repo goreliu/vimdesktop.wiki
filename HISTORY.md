@@ -7,7 +7,6 @@ VimDesktop 2.2.0 (2017-??-??)
     - <TC_CreateNewFileNewStyle> 支持从 TC 目录的 ShellNew/icons/ext.ico 加载菜单图标。
     - 定时（每 2 秒）检查一次配置文件是否有改动，如有则重新加载配置文件。
 
-
 缺陷修复
 --------
 - TC插件
