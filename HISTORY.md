@@ -1,3 +1,29 @@
+VimDesktop 2.2.1 (2018-04-22)
+=============================
+
+新增功能
+--------
+- 主程序
+    - 删除不再维护的 KeePass 和 WizNote 插件。
+    - 添加 pause 按键。
+    - 添加 <AppendClipboard>，用于往剪切板新增内容。
+    - 修改 #MaxHotkeysPerInterval 为 200。
+    - 添加 <RunAhkInClipboard>，用于运行剪切板中的 AHK 代码。
+    - 添加 <SuspendMachine>，用于待机。
+    - 添加 <AlwaysOnTop>，用于指定当前窗口。
+    - 将 check.ahk 功能整合到主程序中。
+
+- TC插件
+    - 添加 <TC_ThumbsViewSwitchKey>，切换成缩略图模式后自动修改 h l 键为方向键。
+    - 添加新版本 TC 中的 <cm_GoToFirstEntry>、<cm_FocusSrc> 和 <cm_FocusTrg>。
+
+缺陷修复
+--------
+- 主程序
+    - 修复 ScrollLock 错误按键名。
+    - 修复编译时 exe 出错（#19）。
+    - 关闭 DetectHiddenWindows，以避免一些不符合预期的现象。
+
 VimDesktop 2.2.0 (2017-11-06)
 =============================
 
